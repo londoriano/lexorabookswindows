@@ -9,7 +9,7 @@ a{color:var(--gold-d)}a:hover{color:var(--ink)}
 .top{background:var(--ink);color:#efe4cf;padding:16px 0}
 .top .w{max-width:1040px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .brand{display:flex;align-items:center;gap:10px;font:700 21px var(--serif);color:#fbf3e1;text-decoration:none}
-.brand img{height:34px;width:auto}
+.brand img{height:48px;width:auto}
 .back{font-size:15px;color:#cdbfa5;text-decoration:none}.back:hover{color:var(--gold)}
 .doc{padding-top:56px;padding-bottom:80px}
 h1{font:700 clamp(32px,5vw,46px)/1.12 var(--serif);letter-spacing:-.01em;color:var(--ink)}
